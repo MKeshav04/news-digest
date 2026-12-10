@@ -1,15 +1,4 @@
 [
-  "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-  "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-  "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-  "https://cwa-union.org/news/releases/internet-archive-workers-launch-union-campaign-communications-workers-america",
-  "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-  "https://www.alicecaml.org/blog/alice-v0-6-0/",
-  "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-  "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-  "https://alpo.ge/remark.pdf",
-  "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-  "https://spritely.institute/news/lisp-game-jam-devlog-polydraw.html",
   "https://www.masteringemacs.org/article/announcing-dreamcoder",
   "https://lwn.net/Articles/1102982/",
   "https://lobste.rs/s/hneb5m/what_are_you_doing_this_weekend",
@@ -498,5 +487,16 @@
   "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
   "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
   "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
+  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+  "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+  "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "https://www.honeybadger.io/blog/load-shedding/",
+  "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+  "https://figsoda.github.io/nix-quiz/",
+  "https://blog.phoenixrd.com/post-quantum-mls/",
+  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+  "https://addons.mozilla.org/en-US/firefox/addon/certchecker/",
+  "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+  "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+  "https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale"
 ]
