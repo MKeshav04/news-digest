@@ -53,4 +53,3 @@ stories aren't repeated.
 - `digest.py` — the bot
 - `check_feeds.py` — inspect a feed before adding it
 - `seen.json` — links already sent
-- `SPEC.md` — design notes and roadmap
